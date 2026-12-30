@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="272" viewBox="0 0 1200 272" role="img" aria-labelledby="title">
+  <title id="title">Orbit TV · Windows, Android TV, AirPlay</title>
+  <defs>
+    <linearGradient id="sky" x2="0.8" y2="1">
+      <stop stop-color="#0b1825"/><stop offset=".6" stop-color="#164247"/><stop offset="1" stop-color="#79b8a4"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffebb2" stop-opacity=".85"/><stop offset="1" stop-color="#ffe4ac" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="272" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0H1200V272H0Z"/>
+    <circle cx="928" cy="127" r="209" fill="url(#glow)"/>
+    <circle cx="928" cy="127" r="54" fill="#fff1cb"/>
+    <g transform="rotate(-16 928 127)">
+      <ellipse cx="928" cy="127" rx="224" ry="48" stroke="#dcfff2" stroke-opacity=".8" stroke-width="1.5" fill="none"/>
+      <circle cx="1152" cy="127" r="6" fill="#dcfff2"/>
+    </g>
+    <path fill="#407673" d="M415 272L640 146 753 192 815 174 934 210 1083 142 1110 150 1200 99V272Z"/>
+    <path fill="#235459" d="M344 272L590 174 735 208 775 202 932 237 1050 189 1089 197 1200 147V272Z"/>
+    <path fill="#103239" d="M297 272L582 206 698 224 829 258 927 254 1108 211 1200 181V272Z"/>
+    <g fill="#eafff8" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <text x="74" y="82" font-size="17" letter-spacing="5" fill="#8deacc">FUSION</text>
+      <text x="70" y="168" font-size="84" font-weight="700" letter-spacing="-3">Orbit TV</text>
+      <text x="74" y="217" font-size="24">Windows　·　Android TV　·　AirPlay</text>
+    </g>
+  </g>
+</svg>
